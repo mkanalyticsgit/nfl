@@ -1,0 +1,11 @@
+# Core API
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Data
+duckdb>=0.10.0
+pandas>=2.0
+fastparquet>=0.5
+
+# Utils
+python-dotenv>=1.0.0
